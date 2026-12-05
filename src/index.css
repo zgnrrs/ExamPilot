@@ -1,0 +1,134 @@
+
+@import "tailwindcss";
+
+/* Tailwind CSS v4 theme directive */
+/* css-lint-disable unknownAtRules */
+@theme {
+  --color-sage: #A8B99A;
+  --color-sage-light: #E4EBDD;
+  --color-rose: #DCA6AD;
+  --color-rose-light: #F5E5E7;
+  --color-cream: #F7F5F0;
+  --color-olive: #454A42;
+}
+
+/* Dark Mode */
+.dark body {
+  background-color: #20251F;
+}
+
+.dark .bg-white {
+  background-color: #2B322B;
+}
+
+.dark .bg-cream {
+  background-color: #20251F;
+}
+
+.dark .bg-sage-light {
+  background-color: #354034;
+}
+
+.dark .bg-rose-light {
+  background-color: #403237;
+}
+
+.dark .text-olive {
+  color: #E8E9E3;
+}
+
+.dark .text-olive\/60 {
+  color: #B8BDB3;
+}
+
+.dark .text-olive\/50 {
+  color: #A8AEA3;
+}
+
+.dark .border-sage-light {
+  border-color: #414B40;
+}
+
+.dark input {
+  background-color: #252C25;
+  color: #E8E9E3;
+}
+
+.dark input::placeholder {
+  color: #929B90;
+}
+
+.dark .hover\:bg-cream:hover {
+  background-color: #354034;
+}
+
+.dark .hover\:bg-sage-light:hover {
+  background-color: #354034;
+}
+
+.dark .hover\:bg-rose-light:hover {
+  background-color: #403237;
+}
+
+/* Dark mode refinements */
+.dark select,
+.dark input[type="date"],
+.dark input[type="number"],
+.dark input[type="text"] {
+  background-color: #252C25;
+  color: #E8E9E3;
+  border-color: #414B40;
+}
+
+.dark select option {
+  background-color: #252C25;
+  color: #E8E9E3;
+}
+
+.dark .bg-cream\/50 {
+  background-color: #252C25;
+}
+
+.dark .bg-sage-light\/40,
+.dark .bg-sage-light\/50 {
+  background-color: #354034;
+}
+
+.dark .bg-rose-light\/40,
+.dark .bg-rose-light\/50 {
+  background-color: #403237;
+}
+
+.dark .border-rose-light {
+  border-color: #584148;
+}
+
+.dark .border-sage-light {
+  border-color: #414B40;
+}
+
+.dark .text-red-500 {
+  color: #F28B8B;
+}
+/* Responsive layout fix */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 0;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  max-width: none !important;
+}
+
+body {
+  overflow-x: hidden;
+}
